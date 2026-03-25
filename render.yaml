@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: zenith-backend
+    env: python
+    region: oregon
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn app:app --bind 0.0.0.0:$PORT --workers 2 --timeout 60"
+    rootDir: backend
+    healthCheckPath: /api/health
+    envVars:
+      - key: FLASK_ENV
+        value: production
+      - key: CORS_ORIGINS
+        sync: false
+      - key: NASA_API_KEY
+        sync: false
+      - key: CACHE_DEFAULT_TIMEOUT
+        value: "300"
+      - key: CACHE_TYPE
+        value: SimpleCache

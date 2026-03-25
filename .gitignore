@@ -1,0 +1,77 @@
+# Environment variables
+.env
+.env.local
+.env.production
+.env*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv/
+*.egg-info/
+
+# React / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.DS_Store
+*.local
+
+# Build outputs
+build/
+dist/
+.next/
+out/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Test files
+test_*.py
+debug_*.py
+*.test.json
+*.pyc
+
+# Temp files
+*.tmp
+*.temp
+.cache/
+
+# Large archives
+*.zip
+
+# Vercel
+.vercel
+.vercelignore
+
+# Gemini / AI agent dirs
+find-skills/
+gemini-workshop/
+ui-ux-pro-max/
+web-design-guidelines/
+plans/
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
